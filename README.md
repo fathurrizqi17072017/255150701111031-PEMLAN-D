@@ -21,3 +21,6 @@ Kumpulan tugas praktikum mata kuliah Pemrograman Lanjut, ditulis dalam Java.
 **Nama:** Muhammad Fathur Rizqi
 **NIM:** 255150701111031
 **Program Studi:** Teknologi Informasi, Universitas Brawijaya
+
+## Catatan
+Ditambahkan oleh anggota kelompok lain.
