@@ -1,0 +1,23 @@
+# === Hasil kompilasi Java ===
+*.class
+*.jar
+*.war
+
+# === Log error JVM ===
+hs_err_pid*
+replay_pid*
+
+# === Folder IDE ===
+.idea/
+.vscode/
+*.iml
+nbproject/
+build/
+dist/
+out/
+bin/
+
+# === File sistem operasi ===
+Thumbs.db
+desktop.ini
+.DS_Store
